@@ -19,6 +19,35 @@ label{display:block;font-size:12px;color:#666;margin:0 0 4px}
 .danger{background:#fff;color:#a22b2b;border:1px solid #ecc}.muted{font-size:12px;color:#777}.notice{font-size:13px;color:#204b3a;white-space:pre-wrap;margin-top:10px}
 .menurow{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #eee}
 @media(min-width:600px){#menu{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  body {
+  background: #fff7f7;
+  color: #292929;
+}
+
+header {
+  background: #B9232D;
+  color: white;
+}
+
+.brand-logo {
+  width: 90%;
+  max-width: 480px;
+  max-height: 110px;
+  object-fit: contain;
+  background: white;
+  border-radius: 10px;
+  padding: 6px;
+}
+
+button.primary {
+  background: #B9232D;
+  color: white;
+}
+
+button.active {
+  background: #B9232D;
+  color: white;
+}
 </style></head><body>
 <header><h1>Home Cafe ☕</h1><p>Restaurant Order Pad · Offline-ready</p></header>
 <nav><button class="active" data-page="take">New Order</button><button data-page="history">Order History</button><button data-page="edit">Menu & Prices</button></nav>
