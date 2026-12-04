@@ -2,7 +2,7 @@ HOME CAFE ORDER PAD — FREE OFFLINE-READY STARTER
 
 WHAT IT DOES
 - Large quick menu buttons
-- Staff name, dine-in/takeaway/parcel and table number
+- Table number and order type (Dining or Delivery)
 - Quantity controls and automatic total
 - Optional kitchen note
 - Saves orders on the device
@@ -17,7 +17,7 @@ This app stores data locally on each phone. Multiple staff can use it on iPhone 
 FREE SETUP WITH GITHUB PAGES (one-time internet required)
 1. Extract this ZIP on a computer.
 2. Sign in/create a free account at https://github.com
-3. Create a PUBLIC repository named home-cafe-order-pad.
+3. Create a PUBLIC repository named homecafe-orderpad.
 4. Upload index.html, manifest.webmanifest and sw.js into the repository root.
 5. Open Settings > Pages.
 6. Select Deploy from a branch, branch main, folder /(root), then Save.
