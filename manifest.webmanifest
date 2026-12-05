@@ -1,14 +1,16 @@
 
+
 {
   "name": "Home Cafe Order Pad",
   "short_name": "Home Cafe",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#c62828",
+  "background_color": "#f5f3ed",
+  "theme_color": "#204b3a",
   "icons": [
     {
-      "src": "ChatGPT Image Dec 5, 2026, 10_59_14 AM.jpg",
+      "src": "./FullSizeRender.jpeg",
+      "sizes": "any",
       "type": "image/jpeg"
     }
   ]
