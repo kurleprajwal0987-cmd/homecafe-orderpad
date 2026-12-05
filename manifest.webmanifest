@@ -1,4 +1,13 @@
 
+
+{
+  "name": "Home Cafe Order Pad",
+  "short_name": "Home Cafe",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7f7",
+  "theme_color": "#B9232D",
   "icons": [
     {
       "src": "./FullSizeRender.jpeg",
@@ -7,3 +16,4 @@
       "purpose": "any"
     }
   ]
+}
