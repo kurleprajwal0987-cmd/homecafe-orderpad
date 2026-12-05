@@ -9,7 +9,7 @@
   "theme_color": "#204b3a",
   "icons": [
     {
-      "src": "./FullSizeRender.jpeg",
+      "src": "./FullSizeRender.jpg",
       "sizes": "any",
       "type": "image/jpeg"
     }
